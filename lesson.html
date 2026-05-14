@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Basics: Styling Your First Page</title>
+    <style>
+        /* 1. FONT-FAMILY & BACKGROUND-COLOR */
+        /* We apply these to the 'body' so the whole page looks consistent */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f7f6; /* A soft light grey/green */
+            color: #333333;            /* Dark grey for better readability */
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+        }
+
+        /* 2. TEXT-ALIGN & FONT-SIZE */
+        header {
+            background-color: #2c3e50; /* Deep navy blue */
+            color: white;              /* Makes text pop against dark background */
+            padding: 40px;
+            text-align: center;        /* Centers the heading and sub-text */
+            border-radius: 8px;
+            margin-bottom: 30px;
+        }
+
+        h1 {
+            font-size: 48px;           /* Large, clear title */
+            margin: 0;
+        }
+
+        /* 3. COLOR (Text Color) */
+        h2 {
+            color: #e67e22;            /* Bright orange to catch the eye */
+            border-bottom: 2px solid #e67e22;
+            display: inline-block;
+        }
+
+        .content-section {
+            background-color: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        /* 4. STYLING LISTS */
+        ul {
+            background-color: #fff3e0; /* Very light orange */
+            padding: 20px 40px;
+            border-radius: 5px;
+        }
+
+        li {
+            font-size: 18px;
+            margin-bottom: 10px;
+            color: #2980b9;            /* Stylish blue for list items */
+        }
+
+        /* 5. STYLING TABLES */
+        table {
+            width: 100%;
+            border-collapse: collapse; /* Removes double borders */
+            margin-top: 20px;
+            font-size: 16px;
+        }
+
+        th, td {
+            padding: 12px;
+            border: 1px solid #ddd;
+            text-align: left;         /* Aligns text to the left of the cell */
+        }
+
+        th {
+            background-color: #27ae60; /* Green header */
+            color: white;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f9f9f9; /* Zebra striping for readability */
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Mastering CSS Basics</h1>
+        <p>Learn how to change colors, fonts, and layouts.</p>
+    </header>
+
+    <div class="content-section">
+        <h2>1. The Paragraph & Text Align</h2>
+        <p>This paragraph is styled using the <strong>font-family</strong> property. It uses a sans-serif font which is easier to read on digital screens. By using <strong>font-size</strong>, we make sure the text isn't too small for the eyes.</p>
+        <p style="text-align: right; color: #7f8c8d;">This specific paragraph is aligned to the right using the <strong>text-align</strong> property.</p>
+    </div>
+
+    <div class="content-section">
+        <h2>2. Our Learning Checklist</h2>
+        <p>Below is an unordered list where each item has a unique text color:</p>
+        <ul>
+            <li>Understanding <strong>color</strong> (Text color)</li>
+            <li>Setting the <strong>background-color</strong></li>
+            <li>Choosing a <strong>font-family</strong></li>
+            <li>Adjusting the <strong>font-size</strong></li>
+        </ul>
+    </div>
+
+    <div class="content-section">
+        <h2>3. Property Summary Table</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Property</th>
+                    <th>What it does</th>
+                    <th>Example Value</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>color</td>
+                    <td>Changes the color of the text.</td>
+                    <td>red, #00FF00, blue</td>
+                </tr>
+                <tr>
+                    <td>background-color</td>
+                    <td>Sets the color of the element's background.</td>
+                    <td>yellow, #333</td>
+                </tr>
+                <tr>
+                    <td>font-size</td>
+                    <td>Changes how large or small text is.</td>
+                    <td>16px, 2em, large</td>
+                </tr>
+                <tr>
+                    <td>text-align</td>
+                    <td>Sets the horizontal alignment of text.</td>
+                    <td>left, center, right</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+</body>
+</html>
